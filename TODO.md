@@ -1,0 +1,9 @@
+- [ ] Visualization module
+- [ ] New protocols
+  - [ ] IETF QUIC (and complete the gQUIC)
+  - [ ] MySQL
+  - [ ] MSSQL
+  - [ ] SMTP
+  - [ ] SMB
+  - [ ] Other interesting protocols for honeypots, thoughts!?
+- [ ] Finalize the composition of RDFP
